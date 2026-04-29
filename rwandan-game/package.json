@@ -1,0 +1,21 @@
+{
+  "name": "rwandan-museum-puzzle-game",
+  "version": "1.0.0",
+  "description": "Educational puzzle game for Rwandan Museum",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["puzzle", "game", "vue", "educational"],
+  "author": "Game Developer",
+  "license": "MIT",
+  "dependencies": {
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.3.9"
+  }
+}
